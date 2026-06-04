@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* ============================================================
+   GNUPlot Scientific Studio - Global Styles
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Scrollbars - thin and styled */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+}
+
+/* Plotly canvas sizing */
+.plotly-graph-div {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Scientific font for data display */
+.font-mono {
+  font-family: 'Consolas', 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+/* Selection highlight animation */
+@keyframes pulse-selection {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.fit-selected {
+  animation: pulse-selection 1.5s ease-in-out infinite;
+}
+
+/* Tech glow effects */
+.tech-glow {
+  box-shadow: 0 0 20px rgba(96, 165, 250, 0.15);
+}
+
+/* Panel transitions */
+.panel-transition {
+  transition: width 0.2s ease, height 0.2s ease;
+}
+
+/* Number inputs */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.5;
+}
+
+/* Color picker */
+input[type="color"] {
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+/* Range input */
+input[type="range"] {
+  accent-color: #3b82f6;
+}
+
+/* Table virtualization */
+.workbook-table {
+  will-change: transform;
+  contain: layout style;
+}
+
+/* GNU Script editor */
+.gnu-editor textarea {
+  font-family: 'Consolas', 'Fira Code', monospace !important;
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+  tab-size: 4;
+}
+
+/* Plot area minimum */
+.plot-area {
+  min-width: 400px;
+  min-height: 300px;
+}

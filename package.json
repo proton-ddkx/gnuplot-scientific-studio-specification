@@ -1,0 +1,41 @@
+{
+  "name": "react-vite-tailwind",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/papaparse": "^5.5.2",
+    "@types/plotly.js-dist-min": "^2.3.4",
+    "@types/uuid": "^10.0.0",
+    "clsx": "2.1.1",
+    "immer": "^11.1.8",
+    "lucide-react": "^1.17.0",
+    "mathjs": "^15.2.0",
+    "numeral": "^2.0.6",
+    "papaparse": "^5.5.3",
+    "plotly.js-dist-min": "^3.6.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "react-resizable-panels": "^4.11.2",
+    "tailwind-merge": "3.4.0",
+    "uuid": "^14.0.0",
+    "xlsx": "^0.18.5",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.2",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
